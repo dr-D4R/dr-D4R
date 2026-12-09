@@ -1,1 +1,1 @@
-<img src="splatoon.gif" width="1000">
+<img src="hihihi.gif" width="1000">
