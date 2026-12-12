@@ -7,6 +7,6 @@
   </a> <h6><p align='right'>wip ig, just too lazy rn<br>to do something really beautiful here</p></h6>
 <hr>
 
-<img src="hihihi.gif" width="1000">
+<img src="artwork-jamsteeec.jpg" width="1000">
 
 <hr>
